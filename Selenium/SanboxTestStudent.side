@@ -1,0 +1,259 @@
+{
+  "id": "bd35e339-0856-45d6-a949-f69309eed98e",
+  "version": "2.0",
+  "name": "SanboxTest",
+  "url": "https://sandbox.moodledemo.net",
+  "tests": [{
+    "id": "e0f3ad5d-2003-403e-9f9f-3a53f31edf7e",
+    "name": "Untitled",
+    "commands": [{
+      "id": "ec320481-b81a-4e31-9943-29dae5f55a4f",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "09d70356-6daf-48fb-8ced-39517dcd3ac6",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1936x1056",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3442b192-ec6c-49f8-b036-6be746db2f27",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "id=lang-menu-toggle",
+      "targets": [
+        ["id=lang-menu-toggle", "id"],
+        ["css=#lang-menu-toggle", "css:finder"],
+        ["xpath=//a[@id='lang-menu-toggle']", "xpath:attributes"],
+        ["xpath=//div[@id='usernavigation']/div[3]/div/a", "xpath:idRelative"],
+        ["xpath=(//a[contains(@href, '#')])[5]", "xpath:href"],
+        ["xpath=//div[3]/div/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "1329c0db-0e13-4547-9d6f-ac41eb38a590",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Acessar",
+      "targets": [
+        ["linkText=Acessar", "linkText"],
+        ["css=.login > a", "css:finder"],
+        ["xpath=//a[contains(text(),'Acessar')]", "xpath:link"],
+        ["xpath=//div[@id='usernavigation']/div[5]/div/span/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://sandbox.moodledemo.net/login/index.php')]", "xpath:href"],
+        ["xpath=//span/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Acessar')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "866401fe-f692-4ce3-a30a-f8c3c812d04c",
+      "comment": "",
+      "command": "click",
+      "target": "id=username",
+      "targets": [
+        ["id=username", "id"],
+        ["name=username", "name"],
+        ["css=#username", "css:finder"],
+        ["xpath=//input[@id='username']", "xpath:attributes"],
+        ["xpath=//form[@id='login']/div/input", "xpath:idRelative"],
+        ["xpath=//div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a1b6dd28-c31e-4350-a54f-6f1b934adbdb",
+      "comment": "",
+      "command": "click",
+      "target": "id=username",
+      "targets": [
+        ["id=username", "id"],
+        ["name=username", "name"],
+        ["css=#username", "css:finder"],
+        ["xpath=//input[@id='username']", "xpath:attributes"],
+        ["xpath=//div[@id='yui_3_18_1_1_1763574507867_12']/input", "xpath:idRelative"],
+        ["xpath=//div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d8eecb05-765d-4310-b0c5-49e64d9d9013",
+      "comment": "",
+      "command": "doubleClick",
+      "target": "id=username",
+      "targets": [
+        ["id=username", "id"],
+        ["name=username", "name"],
+        ["css=#username", "css:finder"],
+        ["xpath=//input[@id='username']", "xpath:attributes"],
+        ["xpath=//div[@id='yui_3_18_1_1_1763574507867_12']/input", "xpath:idRelative"],
+        ["xpath=//div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "fc73d46d-36fb-49b6-a88b-271baa18d977",
+      "comment": "",
+      "command": "type",
+      "target": "id=username",
+      "targets": [
+        ["id=username", "id"],
+        ["name=username", "name"],
+        ["css=#username", "css:finder"],
+        ["xpath=//input[@id='username']", "xpath:attributes"],
+        ["xpath=//div[@id='yui_3_18_1_1_1763574507867_12']/input", "xpath:idRelative"],
+        ["xpath=//div/input", "xpath:position"]
+      ],
+      "value": "student"
+    }, {
+      "id": "60675e89-03b1-4f13-a937-005ac145d83e",
+      "comment": "",
+      "command": "type",
+      "target": "id=password",
+      "targets": [
+        ["id=password", "id"],
+        ["name=password", "name"],
+        ["css=#password", "css:finder"],
+        ["xpath=//input[@id='password']", "xpath:attributes"],
+        ["xpath=//form[@id='login']/div[2]/div/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div/input", "xpath:position"]
+      ],
+      "value": "sandbox24"
+    }, {
+      "id": "299159a7-31d5-42fa-af68-288712ab2e85",
+      "comment": "",
+      "command": "click",
+      "target": "id=loginbtn",
+      "targets": [
+        ["id=loginbtn", "id"],
+        ["css=#loginbtn", "css:finder"],
+        ["xpath=//button[@id='loginbtn']", "xpath:attributes"],
+        ["xpath=//form[@id='login']/div[3]/button", "xpath:idRelative"],
+        ["xpath=//div[3]/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Acessar')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "239013e4-bea0-470b-8fa4-0669094d801b",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=My courses",
+      "targets": [
+        ["linkText=My courses", "linkText"],
+        ["css=.nav-item:nth-child(3) > .nav-link", "css:finder"],
+        ["xpath=//a[contains(text(),'My courses')]", "xpath:link"],
+        ["xpath=//ul[@id='moremenu-691e02f57a69b-navbar-nav']/li[3]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://sandbox.moodledemo.net/my/courses.php')]", "xpath:href"],
+        ["xpath=//li[3]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'My courses')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "1428d698-1974-4ae2-bc3d-592d68829b8a",
+      "comment": "",
+      "command": "click",
+      "target": "css=.multiline > span:nth-child(2)",
+      "targets": [
+        ["css=.multiline > span:nth-child(2)", "css:finder"],
+        ["xpath=//div[@id='course-info-container-2-2']/div/div/a/span[3]/span[2]", "xpath:idRelative"],
+        ["xpath=//span[3]/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ab82fdae-0686-4adf-b426-92b5e025f661",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Participants",
+      "targets": [
+        ["linkText=Participants", "linkText"],
+        ["css=#moremenu-691e02f9a21c4-nav-tabs > .nav-item:nth-child(2) > .nav-link", "css:finder"],
+        ["xpath=//a[contains(text(),'Participants')]", "xpath:link"],
+        ["xpath=//ul[@id='moremenu-691e02f9a21c4-nav-tabs']/li[2]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://sandbox.moodledemo.net/user/index.php?id=2')]", "xpath:href"],
+        ["xpath=//div[2]/nav/ul/li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Participants')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "d83e51cb-b37d-4303-b8cf-5e425127edda",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Grades",
+      "targets": [
+        ["linkText=Grades", "linkText"],
+        ["css=#moremenu-691e02fc801aa-nav-tabs > .nav-item:nth-child(3) > .nav-link", "css:finder"],
+        ["xpath=(//a[contains(text(),'Grades')])[2]", "xpath:link"],
+        ["xpath=//ul[@id='moremenu-691e02fc801aa-nav-tabs']/li[3]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://sandbox.moodledemo.net/grade/report/index.php?id=2')]", "xpath:href"],
+        ["xpath=//div[2]/nav/ul/li[3]/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "87321bf2-376f-4b0d-be79-3642772781c5",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Activities",
+      "targets": [
+        ["linkText=Activities", "linkText"],
+        ["css=#moremenu-691e030056823-nav-tabs > .nav-item:nth-child(4) > .nav-link", "css:finder"],
+        ["xpath=//a[contains(text(),'Activities')]", "xpath:link"],
+        ["xpath=//ul[@id='moremenu-691e030056823-nav-tabs']/li[4]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://sandbox.moodledemo.net/course/overview.php?id=2')]", "xpath:href"],
+        ["xpath=//div[2]/nav/ul/li[4]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Activities')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "983ddfd3-2b58-4f76-93bb-0c79f3169293",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Competencies",
+      "targets": [
+        ["linkText=Competencies", "linkText"],
+        ["css=.nav-item:nth-child(5) > .nav-link", "css:finder"],
+        ["xpath=//a[contains(text(),'Competencies')]", "xpath:link"],
+        ["xpath=//ul[@id='moremenu-691e03027ee0f-nav-tabs']/li[5]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://sandbox.moodledemo.net/admin/tool/lp/coursecompetencies.php?courseid=2')]", "xpath:href"],
+        ["xpath=//li[5]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Competencies')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "1f6133f2-2e5d-4b5a-b646-ab6fd982d249",
+      "comment": "",
+      "command": "click",
+      "target": "css=.userinitials",
+      "targets": [
+        ["css=.userinitials", "css:finder"],
+        ["xpath=//a[@id='user-menu-toggle']/span/span/span/span", "xpath:idRelative"],
+        ["xpath=//span/span/span/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d49c8a99-dbf9-45b2-b9c3-169407acdbe4",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Log out",
+      "targets": [
+        ["linkText=Log out", "linkText"],
+        ["css=#carousel-item-main > .dropdown-item:nth-child(11)", "css:finder"],
+        ["xpath=//a[contains(text(),'Log out')]", "xpath:link"],
+        ["xpath=//div[@id='carousel-item-main']/a[9]", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://sandbox.moodledemo.net/login/logout.php?sesskey=rrQ487XdpK')]", "xpath:href"],
+        ["xpath=//a[9]", "xpath:position"],
+        ["xpath=//a[contains(.,'Log out')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "6bf911f7-355e-495a-b5fa-2834578f33aa",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["e0f3ad5d-2003-403e-9f9f-3a53f31edf7e"]
+  }],
+  "urls": ["https://sandbox.moodledemo.net/"],
+  "plugins": []
+}
